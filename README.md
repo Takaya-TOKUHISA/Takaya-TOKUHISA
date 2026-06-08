@@ -1,16 +1,18 @@
-## Hi there 👋
+# 自己紹介
 
-<!--
-**Takaya-TOKUHISA/Takaya-TOKUHISA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+情報系の学生です。
+OS・ネットワーク・クラウドなどのシステム基盤技術に興味があります。
 
-Here are some ideas to get you started:
+## 現在取り組んでいること
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* OSにおける機密情報追跡機能の研究準備
+* 自作OSの機能拡張
+
+## 興味分野
+
+* オペレーティングシステム
+* ネットワーク
+* クラウドインフラ
+* データベース
+* セキュリティ
+
